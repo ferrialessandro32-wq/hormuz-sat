@@ -1,5 +1,5 @@
 {
-  "generato_utc": "2026-12-10T16:59:07Z",
+  "generato_utc": "2026-12-10T22:48:55Z",
   "fonte": "Copernicus Sentinel-1 GRD via Copernicus Data Space Ecosystem, rilevamento CFAR",
   "nota": "Conteggio istantaneo di navi lunghe presenti nella zona al passaggio del satellite, incluse quelle con AIS spento. Indice di attività, non barili. Le righe precedenti al 29/09/2026 non hanno n_sts e n_merged e contano gli oggetti, non le navi stimate.",
   "legenda": "n_ge180m/n_ge250m = navi stimate (i trasbordi contano 2 navi); n_sts = coppie affiancate in trasbordo; n_merged = oggetti di più navi in fila; n_ais_match = navi grandi viste anche dall'AIS di data-tracking; n_dark = navi grandi viste dal radar ma non dall'AIS (al buio, oppure fuori dalla copertura AIS di data-tracking: è un massimo); n_fixed_excluded = strutture fisse escluse (boe, moli, piattaforme); n_stationary = navi ferme nello stesso punto da molte immagini (depositi galleggianti), incluse nei conteggi; berth_ships = navi grandi ai punti di carico, berth_cargo_mb = loro carico stimato, load_mbd_est = ritmo di carico stimato (carico all'ormeggio / 1,25 giorni di permanenza): istantanea, va mediata su più immagini. Zone: hormuz (stretto), yanbu e fujairah (terminal di bypass), sohar_sts (area trasbordi), ras_tanura, mina_ahmadi, basra, kharg, das (terminal di carico nel Golfo), yanbu_berths (punti di carico di Yanbu e Muajjiz), ceyhan (terminal di Ceyhan).",
@@ -85,15 +85,15 @@
       "sea_fraction": 0.94
     },
     "mina_ahmadi": {
-      "acq_utc": "2026-12-10T02:46:11Z",
-      "n_ge180m": 70,
-      "n_ge250m": 57,
-      "n_sts": 14,
-      "n_merged": 11,
+      "acq_utc": "2026-12-10T02:46:40Z",
+      "n_ge180m": 84,
+      "n_ge250m": 65,
+      "n_sts": 18,
+      "n_merged": 12,
       "n_ais_match": 0,
-      "n_dark": 70,
+      "n_dark": 84,
       "ais_snapshot_utc": "2026-12-10T02:31:21Z",
-      "n_fixed_excluded": 26,
+      "n_fixed_excluded": 0,
       "n_stationary": 2,
       "berth_ships": 0,
       "berth_cargo_mb": 0.0,
@@ -133,20 +133,20 @@
       "sea_fraction": 0.96
     },
     "das": {
-      "acq_utc": "2026-12-07T02:22:48Z",
-      "n_ge180m": 35,
-      "n_ge250m": 30,
-      "n_sts": 7,
-      "n_merged": 8,
+      "acq_utc": "2026-12-10T14:32:24Z",
+      "n_ge180m": 19,
+      "n_ge250m": 17,
+      "n_sts": 4,
+      "n_merged": 4,
       "n_ais_match": null,
       "n_dark": null,
       "ais_snapshot_utc": null,
-      "n_fixed_excluded": 0,
+      "n_fixed_excluded": 2,
       "n_stationary": 0,
       "berth_ships": null,
       "berth_cargo_mb": null,
       "load_mbd_est": null,
-      "sea_fraction": 0.99
+      "sea_fraction": 0.98
     },
     "ceyhan": {
       "acq_utc": "2026-12-10T03:34:01Z",
