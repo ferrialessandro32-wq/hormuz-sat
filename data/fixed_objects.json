@@ -1,6 +1,6 @@
 {
  "nota": "Oggetti rilevati nello stesso punto in almeno il 60% delle immagini della zona e mai associati a una nave AIS. 'celle' = strutture fisse (boe, moli, piattaforme: forma tozza), escluse dai conteggi. 'navi_ferme' = forma da nave (almeno 3 volte pi\u00f9 lunga che larga): navi ferme a lungo, per esempio depositi galleggianti, che restano nei conteggi.",
- "aggiornato_utc": "2026-12-15T21:52:30Z",
+ "aggiornato_utc": "2026-12-16T07:01:59Z",
  "celle": {
   "sohar_sts": [
    [
@@ -30,54 +30,78 @@
     13381
    ]
   ],
-  "mina_ahmadi": [
+  "yanbu": [
    [
-    24081,
-    14524
+    19055,
+    12045
    ],
    [
-    24037,
-    14557
+    19073,
+    12057
    ],
    [
-    24038,
-    14559
+    19081,
+    12062
    ],
    [
-    24048,
-    14494
+    19074,
+    12070
    ],
    [
-    24034,
-    14514
+    19015,
+    12069
    ],
    [
-    24032,
-    14566
+    19074,
+    12063
    ],
    [
-    24057,
-    14481
+    19085,
+    12074
    ],
    [
-    24052,
-    14513
+    19074,
+    12060
    ],
    [
-    24056,
-    14514
+    19032,
+    12075
    ],
    [
-    24050,
-    14509
+    19088,
+    12073
    ],
    [
-    24026,
-    14479
+    19081,
+    12009
    ],
    [
-    24054,
-    14479
+    19021,
+    12067
+   ],
+   [
+    19070,
+    12057
+   ],
+   [
+    19105,
+    12073
+   ],
+   [
+    19025,
+    12068
+   ],
+   [
+    19001,
+    12050
+   ],
+   [
+    18967,
+    12073
+   ],
+   [
+    19117,
+    11969
    ]
   ],
   "yanbu_berths": [
@@ -177,6 +201,10 @@
    ]
   ],
   "yanbu": [
+   [
+    19098,
+    12060
+   ],
    [
     19085,
     12058
