@@ -1,6 +1,6 @@
 {
  "nota": "Oggetti rilevati nello stesso punto in almeno il 60% delle immagini della zona e mai associati a una nave AIS. 'celle' = strutture fisse (boe, moli, piattaforme: forma tozza), escluse dai conteggi. 'navi_ferme' = forma da nave (almeno 3 volte pi\u00f9 lunga che larga): navi ferme a lungo, per esempio depositi galleggianti, che restano nei conteggi.",
- "aggiornato_utc": "2026-12-21T15:27:28Z",
+ "aggiornato_utc": "2026-12-21T22:08:00Z",
  "celle": {
   "sohar_sts": [
    [
@@ -12,24 +12,18 @@
     12240
    ]
   ],
-  "kharg": [
+  "ras_tanura": [
    [
-    25183,
-    14675
-   ]
-  ],
-  "ceyhan": [
-   [
-    17980,
-    18443
+    25108,
+    13311
    ],
    [
-    17945,
-    18417
+    25066,
+    13334
    ],
    [
-    17970,
-    18441
+    25020,
+    13381
    ]
   ],
   "yanbu_berths": [
